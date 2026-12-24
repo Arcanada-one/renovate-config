@@ -18,8 +18,8 @@ everywhere."
 
 `default.json` sets the shared baseline: `config:recommended`, semantic
 commits, dependency dashboard, weekly schedule, major-update approval gate,
-devDependency automerge, and GitHub Actions digest pinning (per the ecosystem
-S4 supply-chain rule). The named presets add stack-specific package groupings
+devDependency automerge, and GitHub Actions digest pinning (per the S4
+supply-chain rule of Arcanada, the Laboratory of Autonomous Systems and Technologies (LAST)). The named presets add stack-specific package groupings
 so a related family of packages (e.g. `@nestjs/*`, or `react` +
 `react-dom`) bumps in a single PR instead of one PR per package.
 
@@ -57,7 +57,7 @@ dependency rule once, roll it out everywhere" behaviour this repo exists for.
 
 ## Internal version hub (pnpm Catalog)
 
-For monorepos in the ecosystem that use pnpm workspaces (e.g.
+For monorepos of the laboratory that use pnpm workspaces (e.g.
 [`arcanada-shared`](https://github.com/Arcanada-one/arcanada-shared)), the
 [pnpm Catalog](https://pnpm.io/catalogs) feature (`catalog:` field in
 `pnpm-workspace.yaml`) is the internal, same-repo equivalent of this preset
@@ -71,6 +71,10 @@ no extra configuration needed here.
 ```bash
 npx --yes renovate-config-validator default.json nestjs.json react.json
 ```
+
+## About
+
+renovate-config is a project of the Arcanada Laboratory: <https://arcanada.ai/en/>. Contact: mail@arcanada.ai.
 
 ## License
 
